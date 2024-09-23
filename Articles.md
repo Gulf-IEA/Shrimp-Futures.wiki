@@ -7,3 +7,5 @@ Articles and other links of information about recent happenings in the shrimp in
 [Indian shrimp forced labor - 9/24](https://www.seafoodsource.com/news/supply-trade/indian-shrimp-added-to-us-list-of-goods-likely-made-with-forced-labor?utm_source=marketo&utm_medium=email&utm_campaign=newsletter&utm_content=newsletter)
 
 [India shrimp ban - 9/24](https://www.seafoodsource.com/news/supply-trade/india-claims-usd-500-million-in-losses-from-us-wild-caught-shrimp-ban?utm_source=marketo&utm_medium=email&utm_campaign=newsletter&utm_content=newsletter&mkt_tok=NzU2LUZXSi0wNjEAAAGVXUfy6h_KYwoL6bWI3ML4_wdPYQ-zCAMmqADULMe5w8K_4yOcEnL2tWmQTT5q0mXiICOMHj9Ec63miTtFefCF3hozvUCV3NfytV4i-hreZ4A0KFs)
+
+[TED enforcement - 9/24](https://www.nationalfisherman.com/shrimpers-demands-action-on-turtle-conservation-standards)
